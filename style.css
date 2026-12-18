@@ -1,0 +1,102 @@
+/* Use the reader's chosen font size; everything else scales from it (rem). */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f7f7f7;
+}
+
+/* One centred column that never gets wider than is comfortable to read. */
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h1 { font-size: 1.75rem; margin-top: 0; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+/* Input and button sit side by side, and wrap onto two lines if space runs out. */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  font: inherit;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #555;
+  border-radius: 0.375rem;
+  background: #fff;
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: 2px solid #1f4fbf;
+  border-radius: 0.375rem;
+  background: #1f4fbf;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover { background: #173c94; }
+
+/* A thick, obvious outline shows where keyboard focus is. */
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #e07b00;
+  outline-offset: 2px;
+}
+
+.message {
+  color: #b00020;
+  font-weight: 600;
+  min-height: 1.5em; /* keeps the layout from jumping when the message appears */
+  margin: 0.5rem 0 0;
+}
+
+/* Each question is a row: text on the left, Delete on the right. */
+#question-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+#question-list li {
+  margin-bottom: 0.5rem;
+}
+
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 0.375rem;
+}
+
+.item-text {
+  flex: 1 1 12rem;
+  overflow-wrap: anywhere; /* long questions wrap instead of overflowing */
+}
+
+.delete-button {
+  background: #fff;
+  color: #b00020;
+  border-color: #b00020;
+}
+
+.delete-button:hover { background: #fdecee; }

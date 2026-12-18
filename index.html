@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Question Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Interview Question Bank</h1>
+
+    <!-- A form lets Enter and the Add button both submit. -->
+    <form id="add-form" novalidate>
+      <label for="question-input">New practice question</label>
+      <div class="row">
+        <input id="question-input" type="text" autocomplete="off"
+               aria-describedby="message">
+        <button type="submit">Add</button>
+      </div>
+      <!-- role="alert" makes screen readers read the message out loud. -->
+      <p id="message" class="message" role="alert"></p>
+    </form>
+
+    <h2>My questions</h2>
+    <p id="empty-note">No questions yet. Add one above.</p>
+    <ol id="question-list"></ol>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
